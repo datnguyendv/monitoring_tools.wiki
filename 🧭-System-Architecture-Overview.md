@@ -37,3 +37,14 @@ Consul | Service discovery for dynamic target registration.
 * Alertmanager for routing & deduplication
 * Notification channels: Slack, Telegram, Email, Opsgenie, etc.
 
+# 🌐 Multi-Cluster / Multi-Region Support
+* We support scalable observability across multiple Kubernetes clusters or VM regions:
+* Centralized Thanos Query aggregates metrics from different clusters
+* Cross-cluster alerting handled via unified Alertmanager
+* Use of vmagent or Prometheus in each cluster for local collection
+
+# 🔐 Security & Access Control
+* Grafana: Role-Based Access Control (RBAC), data source restrictions
+* Prometheus/Thanos endpoints: mTLS, basic auth, IP allowlists
+* Object storage access via IAM / service accounts
+
