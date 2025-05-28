@@ -6,9 +6,7 @@ Welcome to the official Wiki for the Monitoring Tools project. This wiki serves 
 ### 🧪 Practical Use Cases
 ### 🔍 Troubleshooting
 ## 💡 Future Improvements
-Automated deployment with Ansible & Helm
-
-Advanced monitoring for AI/ML workloads, databases (MongoDB, PostgreSQL, Redis)
-
-Security and RBAC setup for Grafana and Prometheus
+* Automated deployment with Ansible & Helm
+* Advanced monitoring for AI/ML workloads, databases (MongoDB, PostgreSQL, Redis)
+* Security and RBAC setup for Grafana and Prometheus
 
