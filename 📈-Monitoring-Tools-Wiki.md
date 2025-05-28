@@ -1,4 +1,4 @@
-# 📈 Monitoring Tools Wiki
+
 Welcome to the official Wiki for the Monitoring Tools project. This wiki serves as a central hub for technical documentation, tutorials, best practices, and troubleshooting guides related to modern monitoring stacks. Whether you're just getting started or scaling a multi-cluster observability platform, you'll find the resources you need here.
 ## 📚 Table of Contents
 ### 🧭 Overview
