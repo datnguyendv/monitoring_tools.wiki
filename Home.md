@@ -3,6 +3,7 @@
 # 📚 Table of Contents
 ## 🧭 Overview
 * [System Architecture Overview](https://github.com/datnguyendv/monitoring_tools/wiki/%F0%9F%A7%AD-System-Architecture-Overview)
+* [Reference Architecture Diagrams](https://github.com/datnguyendv/monitoring_tools/wiki/Reference-Architecture-Diagrams)
 ## ⚙️ Setup Tutorials
 ## 🧪 Practical Use Cases
 ## 🔍 Troubleshooting
