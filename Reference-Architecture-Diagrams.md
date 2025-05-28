@@ -10,4 +10,4 @@ Use case: Small to medium workloads, self-managed Kubernetes cluster or bare-met
 * Optional: Local `vmagent`
 
 ## Diagram:
-![diagram description](../wiki-assets/single_cluster.png)
+![diagram description](./wiki-assets/single_cluster.png)
