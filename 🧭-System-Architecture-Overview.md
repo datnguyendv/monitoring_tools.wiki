@@ -10,3 +10,30 @@ VictoriaMetrics / Thanos | Long-term storage backend; supports high performance 
 vmagent / node_exporter / custom exporters | Metric collectors and forwarders from services and nodes.
 Consul | Service discovery for dynamic target registration.
 
+# 🧱 Architecture Layers
+1. Data Collection Layer
+* Exporters (e.g., node_exporter, redis_exporter, blackbox_exporter)
+* vmagent / Prometheus scrape targets
+* Dynamic target discovery via Consul or static configs
+
+2. Data Ingestion Layer
+* Prometheus scrapes metrics
+* Optional: Push via remote_write to VictoriaMetrics / Thanos Receiver
+* vmagent acts as gateway in large-scale setups
+
+3. Storage Layer
+* Short-term: Prometheus TSDB
+* Long-term:
+* * VictoriaMetrics Cluster (for high-performance write/read at scale)
+* * Thanos with S3/GCS/Object Storage (for federated, HA setups)
+
+4. Query & Visualization Layer
+* Grafana dashboards
+* Thanos Query (aggregates from sidecars or store APIs)
+* VMSelect (VictoriaMetrics cluster query component)
+
+5. Alerting Layer
+* Prometheus alert rules
+* Alertmanager for routing & deduplication
+* Notification channels: Slack, Telegram, Email, Opsgenie, etc.
+
