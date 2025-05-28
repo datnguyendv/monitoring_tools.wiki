@@ -1,4 +1,4 @@
-This page outlines the architecture of our monitoring platform, which is built using modular, scalable, and cloud-native components. The system is designed to collect, store, visualize, and alert on telemetry data from distributed services across single or multiple clusters.
+> This page outlines the architecture of our monitoring platform, which is built using modular, scalable, and cloud-native components. The system is designed to collect, store, visualize, and alert on telemetry data from distributed services across single or multiple clusters.
 # 🔧 Core Components
 
 Component | Role
@@ -24,8 +24,8 @@ Consul | Service discovery for dynamic target registration.
 3. Storage Layer
 * Short-term: Prometheus TSDB
 * Long-term:
-  * VictoriaMetrics Cluster (for high-performance write/read at scale)
-  * Thanos with S3/GCS/Object Storage (for federated, HA setups)
+> * VictoriaMetrics Cluster (for high-performance write/read at scale)
+> * Thanos with S3/GCS/Object Storage (for federated, HA setups)
 
 4. Query & Visualization Layer
 * Grafana dashboards
