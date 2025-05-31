@@ -40,6 +40,12 @@ node_cpu_seconds_total
 
 You should see time series data from all nodes in your Minikube cluster.
 
+# Deploy Grafana visualization
+
+``` bash
+helm install singapore-graf grafana/grafana -f visualization-grafana/helm/grafana.yaml -n monitoring
+```
+
 # Deploy MongoDB Example
 
 Let’s now deploy MongoDB into the `mongodb` namespace:
