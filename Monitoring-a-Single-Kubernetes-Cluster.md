@@ -3,7 +3,7 @@ For this example, we’ll simulate the setup in Minikube, and assume the cluster
 
 > For reference architecture, see this [diagram](https://github.com/datnguyendv/monitoring_tools/wiki/Reference-Architecture-Diagrams#-1-single-cluster-basic).
 
-# Step 1: Prepare Namespaces
+# Prepare Namespaces
 
 We will create two namespaces:
 
@@ -12,7 +12,7 @@ kubectl create namespace monitoring
 kubectl create namespace mongodb
 ```
 
-# Step 2: Install Prometheus with Helm
+# Install Prometheus with Helm
 
 We’ll use the official kube-prometheus-stack Helm chart to deploy Prometheus and related components into the monitoring namespace.
 
@@ -24,7 +24,7 @@ helm install singapore prometheus-community/kube-prometheus-stack -f scrape-prom
 
 After installation, Prometheus will automatically collect node-level metrics and Kubernetes control plane metrics.
 
-# Step 3: Access Prometheus and Verify Setup
+# Access Prometheus and Verify Setup
 
 Port-forward Prometheus UI to your localhost:
 
@@ -39,3 +39,5 @@ node_cpu_seconds_total
 ```
 
 You should see time series data from all nodes in your Minikube cluster.
+
+
