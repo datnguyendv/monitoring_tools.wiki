@@ -79,3 +79,21 @@ kubectl -n mongodb apply -f metrics-exporter/mongodb/k8s/service.yaml
 ```
 
 Make sure the MongoDB exporter is pointing to your MongoDB instance via environment variables or connection string.
+
+# Add a ServiceMonitor for MongoDB Exporter
+
+**ServiceMonitor** is **custom CRD** of `prometheus operator`. When apply **ServiceMonitor**, prometheus will scrape resource automaticaly. Ensure `namespaceSelector.matchNames` and `labels.release` includes:
+```bash
+namespaceSelector:
+  matchNames:
+    - mongodb <--- it must be namespace of exporter deployment
+```
+
+``` bash
+  labels:
+    release:  <--- name of release of prometheus
+```
+Apply ServiceMonitor:
+```bash
+kubectl -n monitoring apply -f scrape-prometheus/helm/service_monitor/mongo-exporter.yaml
+```
