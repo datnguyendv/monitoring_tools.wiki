@@ -5,6 +5,7 @@
 * [System Architecture Overview](https://github.com/datnguyendv/monitoring_tools/wiki/%F0%9F%A7%AD-System-Architecture-Overview)
 * [Reference Architecture Diagrams](https://github.com/datnguyendv/monitoring_tools/wiki/Reference-Architecture-Diagrams)
 ## ⚙️ Setup Tutorials
+* [Monitoring A Single Cluster](https://github.com/datnguyendv/monitoring_tools/wiki/Monitoring-a-Single-Kubernetes-Cluster)
 ## 🧪 Practical Use Cases
 ## 🔍 Troubleshooting
 # 💡 Future Improvements
