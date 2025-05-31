@@ -82,18 +82,36 @@ Make sure the MongoDB exporter is pointing to your MongoDB instance via environm
 
 # Add a ServiceMonitor for MongoDB Exporter
 
-**ServiceMonitor** is **custom CRD** of `prometheus operator`. When apply **ServiceMonitor**, prometheus will scrape resource automaticaly. Ensure `namespaceSelector.matchNames` and `labels.release` includes:
+**ServiceMonitor** is **custom CRD** of `prometheus operator`. When apply **ServiceMonitor**, prometheus will scrape resource automaticaly. Ensure `namespaceSelector.matchNames` and `metadata.labels.release` includes:
 ```bash
-namespaceSelector:
-  matchNames:
-    - mongodb <--- it must be namespace of exporter deployment
-```
-
-``` bash
+...
+metadata:
   labels:
-    release:  <--- name of release of prometheus
+    release: singapore  <--- name of release of prometheus
+...
+  namespaceSelector:
+    matchNames:
+      - mongodb <--- it must be namespace of exporter deployment
+...
 ```
 Apply ServiceMonitor:
 ```bash
 kubectl -n monitoring apply -f scrape-prometheus/helm/service_monitor/mongo-exporter.yaml
 ```
+
+# Verify MongoDB Metrics in Prometheus
+
+Wait a few seconds, then go back to Prometheus UI and try this query:
+
+``` bash
+mongodb_up
+```
+Or explore metrics such as:
+``` bash
+mongodb_ss_mem_resident_bytes
+mongodb_mongod_op_counters_total
+```
+
+If data appears, your setup is working!
+
+_End of guide._
