@@ -46,6 +46,22 @@ You should see time series data from all nodes in your Minikube cluster.
 helm install singapore-graf grafana/grafana -f visualization-grafana/helm/grafana.yaml -n monitoring
 ```
 
+Access Grafana and Verify Setup
+
+Port-forward Prometheus UI to your localhost:
+
+``` bash
+kubectl port-forward -n monitoring svc/singapore-graf-grafana 9090
+```
+Then open http://localhost:9090/ in your browser.
+
+Add `prometheus` as a datasource.
+
+To verify that node metrics are being collected, try running this query:
+``` bash
+node_cpu_seconds_total
+```
+
 # Deploy MongoDB Example
 
 Let’s now deploy MongoDB into the `mongodb` namespace:
