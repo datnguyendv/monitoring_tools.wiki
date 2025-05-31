@@ -40,4 +40,42 @@ node_cpu_seconds_total
 
 You should see time series data from all nodes in your Minikube cluster.
 
+# Deploy MongoDB Example
 
+Let’s now deploy MongoDB into the `mongodb` namespace:
+
+``` bash
+kubectl -n mongodb create deployment mongodb --image=mongodb/mongodb-community-server:latest
+kubectl -n mongodb expose deployment mongodb --port=27017 --target-port=27017
+```
+
+Ensure that the MongoDB pod and service are running correctly:
+
+``` bash
+kubectl get pods -n mongodb
+kubectl get svc -n mongodb
+```
+
+Create mongodb user for `mongdb-exporter` service:
+
+``` bash
+db.createUser({
+  user: "exporter",
+  pwd: "exporterpass",
+  roles: [
+    { role: "clusterMonitor", db: "admin" },           // required for serverStatus
+    { role: "readAnyDatabase", db: "admin" }
+  ]
+})
+```
+
+# Add MongoDB Exporter
+Install a MongoDB exporter (e.g., `[bitnami/mongodb-exporter](https://github.com/bitnami/bitnami-docker-mongodb-exporter)`) in the same namespace.
+
+Or using a manifest-based setup, deploy it like this:
+``` bash
+kubectl -n mongodb apply -f metrics-exporter/mongodb/k8s/deployment.yaml
+kubectl -n mongodb apply -f metrics-exporter/mongodb/k8s/service.yaml
+```
+
+Make sure the MongoDB exporter is pointing to your MongoDB instance via environment variables or connection string.
