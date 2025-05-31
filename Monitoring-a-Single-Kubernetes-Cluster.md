@@ -19,7 +19,7 @@ We’ll use the official kube-prometheus-stack Helm chart to deploy Prometheus a
 ``` bash
 helm repo add prometheus-community https://prometheus-community.github.io/helm-charts
 helm repo update
-helm install singapore prometheus-community/kube-prometheus-stack -f scrape-prometheus/helm/kps.yaml -n monitoring
+helm install singapore prometheus-community/kube-prometheus-stack -f scrape-prometheus/helm/kps-scls.yaml -n monitoring
 ```
 
 After installation, Prometheus will automatically collect node-level metrics and Kubernetes control plane metrics.
