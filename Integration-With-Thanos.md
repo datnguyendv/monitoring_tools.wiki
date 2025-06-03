@@ -42,9 +42,31 @@ This config ensures that the Prometheus server will launch with an attached Than
 Create the Kubernetes secret that holds your gcs.yaml file using:
 ``` bash
 kubectl create secret generic thanos-objstore-config \
-  --from-file=thanos.yaml=gcs.yaml -n singapore
+  --from-file=thanos.yaml=scrape-promethues/storage_config/gcs.yaml -n monitoring
 ```
 Then upgrade your Prometheus stack using the Helm values file mentioned above:
 ``` bash
-helm upgrade prometheus-stack prometheus-community/kube-prometheus-stack -n monitoring -f values.yaml
+helm upgrade prometheus-stack prometheus-community/kube-prometheus-stack \
+  -n monitoring \
+  -f scrape-promethues/helm/kps-scls-thanos.yaml
 ```
+
+## 3. Thanos Query, StoreGateway, Compactor
+
+Once the Thanos sidecar is active, proceed to deploy the rest of the Thanos components using the thanos.yaml file in your source code. These components include:
+* `thanos-query`: Aggregates data from all Prometheus and Store components.
+* `thanos-storegateway`: Allows querying historical metrics from object storage.
+* `thanos-compactor`: Downsamples and enforces retention on long-term metrics.
+Install them using the Bitnami chart:
+``` bash
+helm install thanos bitnami/thanos \
+  --namespace monitoring \
+  -f thanos.yaml
+```
+> Ensure PVCs are properly configured for storegateway and compactor if persistence is enabled.
+
+## 4. Change Grafana Data Source to Thanos
+In grafana, go to Settings -> Data Sources Change the existed URL of prometheus to thanos query url.
+ex: `http://thanos-thanos-query.svc.monitoring.cluster.local:10902`
+
+
