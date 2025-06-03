@@ -66,6 +66,7 @@ helm install thanos bitnami/thanos \
 
 # 4. Change Grafana Data Source to Thanos
 In grafana, go to Settings -> Data Sources Change the existed URL of prometheus to thanos query url.
+
 ex: `http://thanos-thanos-query.svc.monitoring.cluster.local:10902`
 
 > Notes: if you want to setup monitor on gce or ec2. It's here.
