@@ -6,6 +6,7 @@
 * [Reference Architecture Diagrams](https://github.com/datnguyendv/monitoring_tools/wiki/Reference-Architecture-Diagrams)
 ## ⚙️ Setup Tutorials
 * [Monitoring A Single Cluster](https://github.com/datnguyendv/monitoring_tools/wiki/Monitoring-a-Single-Kubernetes-Cluster)
+* [Integrate with Thanos](https://github.com/datnguyendv/monitoring_tools/wiki/Integration-With-Thanos)
 ## 🧪 Practical Use Cases
 ## 🔍 Troubleshooting
 # 💡 Future Improvements
