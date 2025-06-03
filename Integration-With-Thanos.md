@@ -8,8 +8,7 @@ Thanos object storage config file: `scrape-prometheus/storage_config/gcs.yaml`
 
 Thanos Helm values: thanos/helm/thanos.yaml
 
-# Deploy Thanos in Kubernetes
-## 1.Storage Configuration Example (GCS)
+# 1. Config Storage Configuration (GCS)
 Create a file named gcs.yaml with the following contents:
 
 Before configuring the Thanos sidecar, you need to prepare a valid storage configuration file. Below is an example for Google Cloud Storage (GCS). This file will be used by all Thanos components to interact with the object store. The service account should have storage admin role.
@@ -25,7 +24,7 @@ Replace <your-bucket-name> with your actual GCS bucket and <base64-encoded-servi
 
 > You can also create an S3 version of objstore.yaml by following the Thanos documentation: https://thanos.io/tip/thanos/storage.md/
 
-## 2. Thanos Sidecar
+# 2. Install Thanos Sidecar
 To enable Thanos integration with Prometheus, update the Helm configuration for the `kube-prometheus-stack`. In your repository, this configuration is defined in the file `scrape-promethues/helm/kps-scls-thanos.yaml`, specifically under the `prometheus.prometheusSpec.thanos` block:
 
 ``` bash
@@ -51,7 +50,7 @@ helm upgrade prometheus-stack prometheus-community/kube-prometheus-stack \
   -f scrape-promethues/helm/kps-scls-thanos.yaml
 ```
 
-## 3. Thanos Query, StoreGateway, Compactor
+# 3. Setup Thanos Query, StoreGateway, Compactor
 
 Once the Thanos sidecar is active, proceed to deploy the rest of the Thanos components using the thanos.yaml file in your source code. These components include:
 * `thanos-query`: Aggregates data from all Prometheus and Store components.
@@ -65,7 +64,7 @@ helm install thanos bitnami/thanos \
 ```
 > Ensure PVCs are properly configured for storegateway and compactor if persistence is enabled.
 
-## 4. Change Grafana Data Source to Thanos
+# 4. Change Grafana Data Source to Thanos
 In grafana, go to Settings -> Data Sources Change the existed URL of prometheus to thanos query url.
 ex: `http://thanos-thanos-query.svc.monitoring.cluster.local:10902`
 
