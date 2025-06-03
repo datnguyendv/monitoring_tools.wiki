@@ -71,4 +71,4 @@ ex: `http://thanos-thanos-query.svc.monitoring.cluster.local:10902`
 
 > Notes: if you want to setup monitor on gce or ec2. It's here.
 
-_end_of_guide_
+_End of guide._
