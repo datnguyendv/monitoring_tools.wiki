@@ -2,7 +2,7 @@
 
 In this guide, all configurations are based on the source code repository accompanying this tutorial. You can find the actual files referenced below:
 
-Prometheus Helm values: `scrape-prometheus/helm/kps-scls-thanos.yaml`
+Prometheus Helm values: `scrape-prometheus/helm/kps-scls-tn.yaml`
 
 Thanos object storage config file: `scrape-prometheus/storage_config/gcs.yaml`
 
@@ -47,7 +47,7 @@ Then upgrade your Prometheus stack using the Helm values file mentioned above:
 ``` bash
 helm upgrade prometheus-stack prometheus-community/kube-prometheus-stack \
   -n monitoring \
-  -f scrape-promethues/helm/kps-scls-thanos.yaml
+  -f scrape-promethues/helm/kps-scls-tn.yaml
 ```
 
 # 3. Setup Thanos Query, StoreGateway, Compactor
