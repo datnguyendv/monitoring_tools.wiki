@@ -6,7 +6,7 @@
 * [Reference Architecture Diagrams](https://github.com/datnguyendv/monitoring_tools/wiki/Reference-Architecture-Diagrams)
 
 ## 🧪 Architecture & Design Principles
-* [Architecture Decisions & Comparisons](https://github.com/datnguyendv/monitoring_tools/wiki/Architecture-comparisons)
+* [Architecture Decisions & Comparisons](https://github.com/datnguyendv/monitoring_tools/wiki/Architecture-Decisions-&-Comparisons)
 
 ## ⚙️ Setup Tutorials
 * [Monitoring A Single Cluster](https://github.com/datnguyendv/monitoring_tools/wiki/Monitoring-a-Single-Kubernetes-Cluster)
