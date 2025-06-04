@@ -5,11 +5,14 @@
 * [System Architecture Overview](https://github.com/datnguyendv/monitoring_tools/wiki/%F0%9F%A7%AD-System-Architecture-Overview)
 * [Reference Architecture Diagrams](https://github.com/datnguyendv/monitoring_tools/wiki/Reference-Architecture-Diagrams)
 
+## 🧪 Architecture & Design Principles
+* [Architecture Decisions & Comparisons](https://github.com/datnguyendv/monitoring_tools/wiki/Architecture-comparisons)
+
 ## ⚙️ Setup Tutorials
 * [Monitoring A Single Cluster](https://github.com/datnguyendv/monitoring_tools/wiki/Monitoring-a-Single-Kubernetes-Cluster)
 * [Integrate with Thanos](https://github.com/datnguyendv/monitoring_tools/wiki/Integration-With-Thanos)
 * [Multi-cluster-Thanos-Setup](https://github.com/datnguyendv/monitoring_tools/wiki/Multi%E2%80%90cluster-Thanos-Setup)
-## 🧪 Architecture Decisions & Comparisons
+
 
 ## 🔍 Troubleshooting
 # 💡 Future Improvements
