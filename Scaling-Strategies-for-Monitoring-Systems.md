@@ -41,24 +41,29 @@ Common bottlenecks and problems that arise as systems scale:
 * Run `vmstorage` on disks with good IOPS (NVMe or SSD)
 
 # Scaling Design Patterns
-## Pattern 1: Small Single-Cluster Deployment
+
+**Pattern 1: Small Single-Cluster Deployment**
+
 * 1 Prometheus + 1 Grafana
 * Local TSDB + short retention (7–15d)
 * Remote write to single-node VictoriaMetrics
 
-## Pattern 2: Mid-Sized Multi-Team Environment
+**Pattern 2: Mid-Sized Multi-Team Environment**
+
 * Multiple Prometheus shards (per team/namespace)
 * Thanos Sidecars + Query + Store Gateway
 * Long-term metrics stored in S3/GCS
 * Alertmanager with global config
 
-## Pattern 3: High Throughput VM-Based Setup
+**Pattern 3: High Throughput VM-Based Setup**
+
 * vmagent on each VM/node
 * vmagent → vminsert (load-balanced) → vmstorage (x3)
 * vmselect cluster for Grafana queries
 * Retention: 6–12 months
 
-## Pattern 4: Global Observability Platform
+**Pattern 4: Global Observability Platform**
+
 * Prometheus in each cluster with sidecar
 * Thanos Receive + S3
 * Centralized Thanos Query, Query Frontend, Rule
