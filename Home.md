@@ -7,6 +7,7 @@
 
 ## 🧪 Architecture & Design Principles
 * [Architecture Decisions & Comparisons](https://github.com/datnguyendv/monitoring_tools/wiki/Architecture-Decisions-&-Comparisons)
+* [Scaling-Strategies-for-Monitoring-Systems](https://github.com/datnguyendv/monitoring_tools/wiki/Scaling-Strategies-for-Monitoring-Systems)
 
 ## ⚙️ Setup Tutorials
 * [Monitoring A Single Cluster](https://github.com/datnguyendv/monitoring_tools/wiki/Monitoring-a-Single-Kubernetes-Cluster)
