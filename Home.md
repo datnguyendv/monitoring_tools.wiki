@@ -9,7 +9,8 @@
 * [Monitoring A Single Cluster](https://github.com/datnguyendv/monitoring_tools/wiki/Monitoring-a-Single-Kubernetes-Cluster)
 * [Integrate with Thanos](https://github.com/datnguyendv/monitoring_tools/wiki/Integration-With-Thanos)
 * [Multi-cluster-Thanos-Setup](https://github.com/datnguyendv/monitoring_tools/wiki/Multi%E2%80%90cluster-Thanos-Setup)
-## 🧪 Practical Use Cases
+## 🧪 Architecture Decisions & Comparisons
+
 ## 🔍 Troubleshooting
 # 💡 Future Improvements
 * Automated deployment with Ansible & Helm
