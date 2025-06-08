@@ -1,5 +1,5 @@
 >This section covers in-depth comparisons of critical architectural choices for building a scalable monitoring stack. It helps guide when to use certain technologies such as remote_write vs remote_read, or choose between Thanos and VictoriaMetrics based on your use case, performance needs, and operational complexity.
-# Remote Write vs Remote Read
+# ⚙️ Remote Write vs Remote Read
 ## Remote Write
 **Definition**: Prometheus or vmagent sends collected metrics to a remote storage backend (e.g., VictoriaMetrics, Thanos Receive, Cortex) asynchronously.
 **Use cases**:
@@ -36,7 +36,7 @@
 * Use `remote_read` only when you need legacy UI compatibility or minimal architectural changes.
 * Do not rely solely on `remote_read` in high-scale or distributed environments.
 
-# Thanos vs VictoriaMetrics
+# 🔍 Thanos vs VictoriaMetrics
 ## Overview Table
 
 **Feature** | **Thanos** | **VictoriaMetrics**
