@@ -76,8 +76,8 @@ Use VictoriaMetrics if:
 * `Choose Thanos` for long-term, cloud-native, multi-cluster setups, particularly when object storage and query federation across regions/clusters are important.
 * `Choose VictoriaMetrics` for high-throughput, cost-effective, and low-latency metric pipelines with simpler operations.
 * `Suggested guideline`:
-* * `Small-to-medium scale (<100K samples/sec, single cluster)`: Prometheus + remote_write to VM single-node is sufficient.
-* * `Medium-to-large (100K–1M samples/sec)`: VM Cluster is preferred over Thanos for performance.
-* * `Multi-cluster, cloud-first teams (>5 clusters, 10+ Prometheus)`: Thanos offers better federation and query unification.
-* * `Low-ops team with few infra engineers`: VictoriaMetrics simplifies lifecycle management.
+  * `Small-to-medium scale (<100K samples/sec, single cluster)`: Prometheus + remote_write to VM single-node is sufficient.
+  * `Medium-to-large (100K–1M samples/sec)`: VM Cluster is preferred over Thanos for performance.
+  * `Multi-cluster, cloud-first teams (>5 clusters, 10+ Prometheus)`: Thanos offers better federation and query unification.
+  * `Low-ops team with few infra engineers`: VictoriaMetrics simplifies lifecycle management.
 
