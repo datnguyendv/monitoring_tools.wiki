@@ -22,6 +22,7 @@
 **Use cases**:
 * Display historical data directly in Prometheus UI
 * Minimal integration: no external query layer
+
 **Pros**:
 * Seamless integration with existing Prometheus dashboards
 * Simple for backfilling or hybrid queries
