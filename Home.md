@@ -14,6 +14,7 @@
 * [Monitoring A Single Cluster](https://github.com/datnguyendv/monitoring_tools/wiki/Monitoring-a-Single-Kubernetes-Cluster)
 * [Prometheus integrate with Thanos](https://github.com/datnguyendv/monitoring_tools/wiki/Prometheus-Integration-With-Thanos)
 * [Multi-cluster-Thanos-Setup](https://github.com/datnguyendv/monitoring_tools/wiki/Multi%E2%80%90cluster-Thanos-Setup)
+* [Thanos integrate with Consul]
 
 
 ## 🔍 Troubleshooting
