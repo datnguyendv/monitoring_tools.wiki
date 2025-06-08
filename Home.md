@@ -16,10 +16,8 @@
 * [Multi-cluster-Thanos-Setup](https://github.com/datnguyendv/monitoring_tools/wiki/Multi%E2%80%90cluster-Thanos-Setup)
 * [Thanos integrate with Consul](https://github.com/datnguyendv/monitoring_tools/wiki/Thanos-Setup-with-Consul-Integration)
 
-
-## 🔍 Troubleshooting
 # 💡 Future Improvements
-* Automated deployment with Ansible & Helm
+* Automated deployment with Ansible
 * Advanced monitoring for AI/ML workloads, databases (MongoDB, PostgreSQL, Redis)
 * Security and RBAC setup for Grafana and Prometheus
 
